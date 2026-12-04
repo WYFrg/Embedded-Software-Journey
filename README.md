@@ -9,3 +9,8 @@ My bare-metal and embedded C learning journey towards Robotics
 1 编译器报错 原因 打错字母
 2 蜂鸣器乱叫 用锁存器代码 P2 = 0xA0;P0 = 0x00 
 3 STC-ISP 要选核心芯片
+
+无法设置闪烁，必须通过延时
+坑点
+1 for循环中不用int unsigned int在外面
+2 for循环嵌套的部分用;

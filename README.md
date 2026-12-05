@@ -10,7 +10,13 @@ My bare-metal and embedded C learning journey towards Robotics
 2 蜂鸣器乱叫 用锁存器代码 P2 = 0xA0;P0 = 0x00 
 3 STC-ISP 要选核心芯片
 
-无法设置闪烁，必须通过延时
+无法设置闪烁，必须通过延时 (后可以通过定时器)
 坑点
 1 for循环中不用int unsigned int在外面
 2 for循环嵌套的部分用;
+
+知道P2相当于看门的，P0进行传递
+利用C的位运算进行流水灯
+坑点
+1 是~不是-
+2 位运算不扎实

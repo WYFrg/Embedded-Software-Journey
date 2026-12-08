@@ -26,5 +26,5 @@ My bare-metal and embedded C learning journey towards Robotics
 可以在代码上进行修改，看硬件其他功能
 坑点
 1 在按键时考虑到硬件会抖动，加入确认
-2 针对CT107D开发板 需要将黄色块绑定独立按键
+2 针对CT107D开发板 需要将跳线帽绑定独立按键
 要点 必须看手册 每个开发板和芯片对应的都不一样
